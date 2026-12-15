@@ -94,7 +94,7 @@
     },
     {
         "name": "Monitor Gamer Gigabyte GS25F2A 25\" 240 Hz Full HD IPS 240 Hz 1 ms - Negro",
-        "price": "Gs. 1.939.000",
+        "price": "Gs. 970.000Gs. 1.939.000",
         "details": {
             "Tipo de pantalla": "24.5\" SS IPS, antirreflejo (Non-glare), retroiluminación Edge, 120% sRGB",
             "Resolución": "Full HD (1920 x 1080)",
@@ -107,7 +107,8 @@
         "categories": [
             "Monitores y Pantallas",
             "Monitores de Uso Diario y Profesional",
-            "Otros Componentes"
+            "Otros Componentes",
+            "Fin de Año"
         ],
         "srcImages": [
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/c/e/celer_image_17_-_2026-02-16t110637.289.jpg",
@@ -193,33 +194,32 @@
         "id": 8
     },
     {
-        "name": "Placa Madre Gigabyte X870 Aorus Stealth ICE AM5 DDR5 ATX",
-        "price": "Gs. 3.209.000",
+        "name": "Placa Madre ASRock B760M PG Riptide LGA 1700 DDR5 Micro ATX Wi-Fi",
+        "price": "Gs. 1.386.000",
         "details": {
-            "Socket de procesador": "AM5",
-            "Chipset": "X870",
-            "Compatibilidad de procesadores": "AMD Ryzen para socket AM5",
-            "Factor de forma": "ATX",
-            "Memoria RAM": "DDR5",
-            "Memoria compatible": "DDR5"
+            "Socket de procesador": "LGA 1700",
+            "Chipset": "B760",
+            "Compatibilidad de procesadores": "Intel Core de 12ª, 13ª y 14ª generación para socket LGA 1700; puede requerir BIOS/FW actualizado.",
+            "Factor de forma": "Micro ATX",
+            "Memoria RAM": "4 x DDR5",
+            "Conectividad destacada": "Wi-Fi integrado"
         },
         "label": "en",
         "categories": [
             "Placas Madre"
         ],
         "srcImages": [
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_gigabyte_x870_aorus_stealth_ice_am5_ddr5_148321_0000.jpg",
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_gigabyte_x870_aorus_stealth_ice_am5_ddr5_148321_0001.jpg",
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_gigabyte_x870_aorus_stealth_ice_am5_ddr5_148321_0002.jpg",
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_gigabyte_x870_aorus_stealth_ice_am5_ddr5_148321_0003.jpg",
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_gigabyte_x870_aorus_stealth_ice_am5_ddr5_148321_0004.jpg",
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_gigabyte_x870_aorus_stealth_ice_am5_ddr5_148321_0005.jpg"
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asrock_b760m_pg_riptide_wifi_lga_1700_ddr5_148308_0000.jpg",
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asrock_b760m_pg_riptide_wifi_lga_1700_ddr5_148308_0001.jpg",
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asrock_b760m_pg_riptide_wifi_lga_1700_ddr5_148308_0002.jpg",
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asrock_b760m_pg_riptide_wifi_lga_1700_ddr5_148308_0003.jpg",
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asrock_b760m_pg_riptide_wifi_lga_1700_ddr5_148308_0004.jpg"
         ],
         "id": 9
     },
     {
         "name": "Monitor Gamer ASUS ROG Strix XG248QSG Ace Gaming 24\" Full HD 610 Hz 0.1 ms - Negro",
-        "price": "Gs. 7.142.000Gs. 12.425.000",
+        "price": "Gs. 6.215.000Gs. 12.425.000",
         "details": {
             "Tipo de pantalla": "Fast TN de 24\"",
             "Resolución": "Full HD (1920 x 1080)",
@@ -231,7 +231,8 @@
         "label": "en",
         "categories": [
             "Monitores y Pantallas",
-            "Monitores Gamer"
+            "Monitores Gamer",
+            "Fin de Año"
         ],
         "srcImages": [
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_gamer_asus_rog_strix_xg248qsg_ace_gaming_24_fhd_610_hz_0_1_ms_negro_146324_0000.jpg"
@@ -302,7 +303,8 @@
         "categories": [
             "Monitores y Pantallas",
             "Monitores Gamer",
-            "Ofertas"
+            "Ofertas",
+            "Nuevo Galaxy"
         ],
         "srcImages": [
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_gamer_asrock_phantom_pg27ffx2a_27_full_hd_ips_520_hz_1_ms_negro_145785_0000.jpg",
@@ -313,6 +315,27 @@
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_gamer_asrock_phantom_pg27ffx2a_27_full_hd_ips_520_hz_1_ms_negro_145785_0005.jpg"
         ],
         "id": 13
+    },
+    {
+        "name": "Monitor Portátil Triple Satellite A-DM3141 14\" para Notebook 360° USB-C",
+        "price": "Gs. 3.308.000",
+        "details": {
+            "Tipo de pantalla": "Plana Dual de 14\"",
+            "Resolución": "Full HD (1920 x 1080)",
+            "Interfaz": "USB Tipo-C",
+            "Compatibilidad": "Win/Mac",
+            "Modos": "Extendido y Triplicado (360°)"
+        },
+        "label": "en",
+        "categories": [
+            "Monitores y Pantallas",
+            "Monitores de Uso Diario y Profesional"
+        ],
+        "srcImages": [
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_portatil_triple_satellite_a_dm3141_14_para_notebook_360deg_usb_c_145346_0000.jpg",
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_portatil_triple_satellite_a_dm3141_14_para_notebook_360deg_usb_c_145346_0001.jpg"
+        ],
+        "id": 14
     },
     {
         "name": "Placa Madre ASUS X870 Max Gaming 7 AM5 DDR5 ATX Wi-Fi",
@@ -336,35 +359,11 @@
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asus_x870_max_gaming_wifi_7_am5_ddr5_145740_0003.jpg",
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asus_x870_max_gaming_wifi_7_am5_ddr5_145740_0004.jpg"
         ],
-        "id": 14
-    },
-    {
-        "name": "Placa Madre ASUS Prime B850M-K AM5 DDR5 Micro ATX",
-        "price": "Gs. 796.000",
-        "details": {
-            "Socket de procesador": "AM5",
-            "Chipset": "B850",
-            "Compatibilidad de procesadores": "AMD Ryzen para socket AM5",
-            "Factor de forma": "Micro ATX",
-            "Memoria RAM": "2 x DIMM, DDR5, hasta 128GB",
-            "Memoria compatible": "DDR5"
-        },
-        "label": "en",
-        "categories": [
-            "Placas Madre"
-        ],
-        "srcImages": [
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asus_prime_b850m_k_am5_ddr5_145736_0000.jpg",
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asus_prime_b850m_k_am5_ddr5_145736_0001.jpg",
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asus_prime_b850m_k_am5_ddr5_145736_0002.jpg",
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asus_prime_b850m_k_am5_ddr5_145736_0003.jpg",
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asus_prime_b850m_k_am5_ddr5_145736_0004.jpg"
-        ],
         "id": 15
     },
     {
         "name": "Placa Madre ASUS B850M AYW Gaming AM5 DDR5 Micro ATX Wi-Fi",
-        "price": "Gs. 1.413.000",
+        "price": "Gs. 1.129.000Gs. 1.413.000",
         "details": {
             "Socket de procesador": "AM5",
             "Chipset": "B850",
@@ -375,7 +374,9 @@
         },
         "label": "en",
         "categories": [
-            "Placas Madre"
+            "Placas Madre",
+            "Nuevo Galaxy",
+            "Fin de Año"
         ],
         "srcImages": [
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asus_b850m_ayw_gaming_wifi_am5_ddr5_145734_0000.jpg",
@@ -426,7 +427,8 @@
         "label": "en",
         "categories": [
             "Monitores y Pantallas",
-            "Monitores Gamer"
+            "Monitores Gamer",
+            "Nuevo Galaxy"
         ],
         "srcImages": [
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_gamer_curvo_teros_te_3251s_va_31_5_qhd_75hz_negro_143260_0000_1.jpg"
@@ -570,7 +572,7 @@
     },
     {
         "name": "Monitor Gamer Alienware AW2725DF OLED 26.7\" QHD 360 Hz / 0.03 ms - Negro",
-        "price": "Gs. 7.942.000",
+        "price": "Gs. 4.370.000Gs. 7.942.000",
         "details": {
             "Tipo de pantalla": "QD-OLED de 26.7\"",
             "Resolución": "QHD (2560 x 1440)",
@@ -583,7 +585,8 @@
         "categories": [
             "Monitores y Pantallas",
             "Monitores Gamer",
-            "Ofertas"
+            "Ofertas",
+            "Fin de Año"
         ],
         "srcImages": [
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_gamer_alienware_aw2725df_oled_26_7_qhd_360_hz_0_03_ms_negro_143083_0000_1.jpg",
@@ -701,34 +704,6 @@
         "id": 26
     },
     {
-        "name": "Placa Madre Gigabyte B550M DS3H AC R2 AM4 DDR4 Micro ATX",
-        "price": "Gs. 805.000",
-        "details": {
-            "Socket de procesador": "AM4",
-            "Chipset": "B550",
-            "Compatibilidad de procesadores": "AMD Ryzen AM4",
-            "Factor de forma": "Micro ATX",
-            "Memoria RAM": "4 x DDR4 DIMM hasta 128 GB",
-            "Conectividad destacada": "LAN Gigabit"
-        },
-        "label": "en",
-        "categories": [
-            "Placas Madre"
-        ],
-        "srcImages": [
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_gigabyte_b550m_ds3h_ac_r2_am4_ddr4_micro_atx_141115_0000_1.jpg",
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_gigabyte_b550m_ds3h_ac_r2_am4_ddr4_micro_atx_141115_0001_1.jpg",
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_gigabyte_b550m_ds3h_ac_r2_am4_ddr4_micro_atx_141115_0002_1.jpg",
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_gigabyte_b550m_ds3h_ac_r2_am4_ddr4_micro_atx_141115_0003_1.jpg"
-        ],
-        "specifications": {
-            "Procesadores AMD Ryzen 5000 G-Series y Series 5000": "",
-            "Procesadores AMD Ryzen 4000 G-Series": "",
-            "Procesadores AMD Ryzen 3000 G-Series y Series 3000": ""
-        },
-        "id": 27
-    },
-    {
         "name": "Monitor Gamer LG UltraGear 27GX790A-B OLED 27\" Full HD 480 Hz / 0.03 ms - Negro",
         "price": "Gs. 6.399.000",
         "details": {
@@ -744,7 +719,8 @@
             "Monitores y Pantallas",
             "Monitores Gamer",
             "LG",
-            "Otros Componentes"
+            "Otros Componentes",
+            "Nuevo Galaxy"
         ],
         "srcImages": [
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_gamer_lg_ultragear_27gx790a_b_oled_27_fhd_480_hz_0_03_ms_negro_140894_0001_1.jpg",
@@ -765,7 +741,7 @@
             "Tratamiento superficie": "Anti-reflejos con baja reflexión",
             "Profundidad de color": "10 bit (1.07 billones de colores)"
         },
-        "id": 28
+        "id": 27
     },
     {
         "name": "Monitor Gamer Samsung Odyssey 3D LS27FG900XN 27\" 4K Ultra HD IPS 165 Hz / 1 ms",
@@ -780,7 +756,8 @@
         "label": "en",
         "categories": [
             "Monitores y Pantallas",
-            "Monitores Gamer"
+            "Monitores Gamer",
+            "Nuevo Galaxy"
         ],
         "srcImages": [
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_gamer_samsung_odyssey_3d_ls27fg900xn_27_4k_ips_165_hz_1_ms_140728_0001_1.jpg",
@@ -805,7 +782,7 @@
             "Interfaz": "USB 3.1, HDMI 2.1, USB-B, Versión HDCP, Versión de puerto de pantalla 1.4",
             "Altavoz": "5 W x 2 canales"
         },
-        "id": 29
+        "id": 28
     },
     {
         "name": "Monitor Curvo Samsung Odyssey OLED G8 LS34DG856SN 34\" WQHD 175 Hz / 0.03 ms",
@@ -831,11 +808,11 @@
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_curvo_samsung_odyssey_oled_g8_ls34dg856sn_34_uwqhd_175_hz_0_03_ms_140727_0004_1.jpg",
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_curvo_samsung_odyssey_oled_g8_ls34dg856sn_34_uwqhd_175_hz_0_03_ms_140727_0005_1.jpg"
         ],
-        "id": 30
+        "id": 29
     },
     {
         "name": "Placa Madre ASRock B850M PRO-A AM5 DDR5 Micro ATX",
-        "price": "Gs. 983.000",
+        "price": "Gs. 885.000Gs. 983.000",
         "details": {
             "Socket de procesador": "AM5",
             "Chipset": "B850",
@@ -846,7 +823,9 @@
         },
         "label": "en",
         "categories": [
-            "Placas Madre"
+            "Placas Madre",
+            "Nuevo Galaxy",
+            "Fin de Año"
         ],
         "srcImages": [
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asrock_b850m_pro_a_am5_ddr5_140328_0000_1.jpg",
@@ -857,7 +836,7 @@
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asrock_b850m_pro_a_am5_ddr5_140328_0005_1.jpg",
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asrock_b850m_pro_a_am5_ddr5_140328_0006_1.jpg"
         ],
-        "id": 31
+        "id": 30
     },
     {
         "name": "Placa Madre ASRock B850M PRO-A AM5 DDR5 Micro ATX Wi-Fi",
@@ -884,7 +863,7 @@
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asrock_b850m_pro_a_wifi_am5_ddr5_140327_0005_1.jpg",
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asrock_b850m_pro_a_wifi_am5_ddr5_140327_0006.jpg"
         ],
-        "id": 32
+        "id": 31
     },
     {
         "name": "Placa Madre ASRock B850 PRO-A AM5 DDR5 ATX",
@@ -911,31 +890,7 @@
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asrock_b850_pro_a_am5_ddr5_140325_0005_1.jpg",
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asrock_b850_pro_a_am5_ddr5_140325_0005.jpg"
         ],
-        "id": 33
-    },
-    {
-        "name": "Monitor Curvo Samsung LS32D396GAN LCD 32\" Full HD 100 Hz / 4 ms - Negro/Gris",
-        "price": "Gs. 1.879.000",
-        "details": {
-            "Tipo de pantalla": "Curvo (1800R) de 32\"",
-            "Resolución": "Full HD (1920 x 1080)",
-            "Frecuencia de actualización": "100 Hz",
-            "Tiempo de respuesta": "4 ms (GTG)"
-        },
-        "label": "en",
-        "categories": [
-            "Monitores y Pantallas",
-            "Monitores Gamer"
-        ],
-        "srcImages": [
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_curvo_samsung_ls32d396gan_lcd_32_full_hd_100_hz_4_ms_negro_gris_140490_0000_1.jpg",
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_curvo_samsung_ls32d396gan_lcd_32_full_hd_100_hz_4_ms_negro_gris_140490_0001_1.jpg",
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_curvo_samsung_ls32d396gan_lcd_32_full_hd_100_hz_4_ms_negro_gris_140490_0002_1.jpg",
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_curvo_samsung_ls32d396gan_lcd_32_full_hd_100_hz_4_ms_negro_gris_140490_0003_1.jpg",
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_curvo_samsung_ls32d396gan_lcd_32_full_hd_100_hz_4_ms_negro_gris_140490_0004_1.jpg",
-            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_curvo_samsung_ls32d396gan_lcd_32_full_hd_100_hz_4_ms_negro_gris_140490_0005_1.jpg"
-        ],
-        "id": 34
+        "id": 32
     },
     {
         "name": "Placa Madre ASRock B850 PRO-A AM5 DDR5 ATX Wi-Fi",
@@ -960,7 +915,7 @@
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asrock_b850_pro_a_wifi_am5_ddr5_140306_0004_1.jpg",
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_asrock_b850_pro_a_wifi_am5_ddr5_140306_0005_1.jpg"
         ],
-        "id": 35
+        "id": 33
     },
     {
         "name": "Monitor Gamer BenQ ZOWIE XL2586X+ 24.1\" Full HD 600 Hz - Negro",
@@ -976,7 +931,8 @@
         "categories": [
             "Monitores y Pantallas",
             "Monitores Gamer",
-            "Ofertas"
+            "Ofertas",
+            "Nuevo Galaxy"
         ],
         "srcImages": [
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_gamer_benq_zowie_xl2586x_24_1_fhd_600_hz_negro_140448_0000_1.jpg",
@@ -994,11 +950,11 @@
             "Protección de pantalla": "Incluye protección contra sombras.",
             "Conectividad moderna": "3 x HDMI 2.1 y 1 x DisplayPort 1.4 que permiten una resolución FHD a 600 Hz."
         },
-        "id": 36
+        "id": 34
     },
     {
         "name": "Monitor Gamer Gigabyte GS25F2 IPS 24.5\" Full HD 200 Hz / 1 ms - Negro",
-        "price": "Gs. 1.283.000",
+        "price": "Gs. 770.000Gs. 1.283.000",
         "details": {
             "Tipo de pantalla": "SS IPS de 24.5\"",
             "Resolución": "Full HD (1920 x 1080)",
@@ -1010,7 +966,8 @@
         "categories": [
             "Monitores y Pantallas",
             "Monitores Gamer",
-            "Otros Componentes"
+            "Otros Componentes",
+            "Fin de Año"
         ],
         "srcImages": [
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_gamer_gigabyte_gs25f2_ips_24_5_full_hd_200_hz_1_ms_negro_140103_0000_1.jpg",
@@ -1043,11 +1000,11 @@
             "Tecnología sin parpadeos para prevenir fatiga visual.": "",
             "Permite mantener el escritorio libre de desorden.": ""
         },
-        "id": 37
+        "id": 35
     },
     {
         "name": "Placa Madre Gigabyte B840M DS3H AM5 DDR5 Micro ATX",
-        "price": "Gs. 1.976.000",
+        "price": "Gs. 989.000Gs. 1.976.000",
         "details": {
             "Socket de procesador": "AM5",
             "Compatibilidad de procesadores": "AMD Ryzen para socket AM5",
@@ -1059,7 +1016,9 @@
         "label": "en",
         "categories": [
             "Placas Madre",
-            "Gigabyte Black Friday "
+            "Gigabyte Black Friday ",
+            "Nuevo Galaxy",
+            "Fin de Año"
         ],
         "srcImages": [
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_gigabyte_b840m_ds3h_am5_ddr5_140061_0000_1.jpg",
@@ -1067,7 +1026,7 @@
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_gigabyte_b840m_ds3h_am5_ddr5_140061_0002_1.jpg",
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_gigabyte_b840m_ds3h_am5_ddr5_140061_0003_1.jpg"
         ],
-        "id": 38
+        "id": 36
     },
     {
         "name": "Placa Madre Gigabyte B860M K LGA 1851 DDR5 Micro ATX",
@@ -1090,7 +1049,7 @@
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_gigabyte_b860m_k_lga_1851_ddr5_140056_0002_1.jpg",
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_gigabyte_b860m_k_lga_1851_ddr5_140056_0003_1.jpg"
         ],
-        "id": 39
+        "id": 37
     },
     {
         "name": "Placa Madre Gigabyte B860M H LGA 1851 DDR5 Micro ATX",
@@ -1113,6 +1072,73 @@
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_gigabyte_b860m_h_lga_1851_ddr5_140055_0002_1.jpg",
             "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/l/placa_madre_gigabyte_b860m_h_lga_1851_ddr5_140055_0003_1.jpg"
         ],
+        "id": 38
+    },
+    {
+        "name": "Monitor LG 27US500-W Ultrafine IPS 27\" 4K Ultra HD 5 ms - Blanco/Negro",
+        "price": "Gs. 2.177.000",
+        "details": {
+            "Tipo de pantalla": "IPS de 27\"",
+            "Resolución": "4K Ultra HD (3840 x 2160)",
+            "Frecuencia de actualización": "60 Hz",
+            "Tiempo de respuesta": "5 ms",
+            "Tecnología": "AMD FreeSync"
+        },
+        "label": "en",
+        "categories": [
+            "Monitores y Pantallas",
+            "Monitores de Uso Diario y Profesional",
+            "Ofertas"
+        ],
+        "srcImages": [
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_lg_27us500_w_ultrafine_ips_27_4k_ultra_hd_5_ms_blanco_negro_137310_0000.jpg",
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_lg_27us500_w_ultrafine_ips_27_4k_ultra_hd_5_ms_blanco_negro_137310_0001.jpg",
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_lg_27us500_w_ultrafine_ips_27_4k_ultra_hd_5_ms_blanco_negro_137310_0002.jpg",
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/m/o/monitor_lg_27us500_w_ultrafine_ips_27_4k_ultra_hd_5_ms_blanco_negro_137310_0003.jpg"
+        ],
+        "id": 39
+    },
+    {
+        "name": "Notebook Acer Aspire 14 AI A14-52M-72FH 14\" Intel Core Ultra 7-256V 16 GB LPDDR5X 1 TB SSD - Steel Gray",
+        "price": "Gs. 5.635.000Gs. 6.650.000",
+        "details": {
+            "Procesador": "Intel Core Ultra 7-256V",
+            "Memoria RAM": "16 GB LPDDR5X",
+            "Almacenamiento": "1 TB SSD",
+            "Pantalla": "14\" WUXGA (1920x1200) IPS",
+            "Sistema operativo": "Windows 11 Home",
+            "Gráficos": "Intel Arc Graphics"
+        },
+        "label": "en",
+        "categories": [
+            "Notebooks de Uso Diario y Profesionales",
+            "Notebooks"
+        ],
+        "srcImages": [
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/n/o/notebook_acer_aspire_14_ai_a14_52m_72fh_14_intel_core_ultra_7_256v_16_gb_lpddr5x_1_tb_ssd_steel_gray_141303_0000_1.jpg",
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/n/o/notebook_acer_aspire_14_ai_a14_52m_72fh_14_intel_core_ultra_7_256v_16_gb_lpddr5x_1_tb_ssd_steel_gray_141303_0001_1.jpg",
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/n/o/notebook_acer_aspire_14_ai_a14_52m_72fh_14_intel_core_ultra_7_256v_16_gb_lpddr5x_1_tb_ssd_steel_gray_141303_0002_1.jpg",
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/n/o/notebook_acer_aspire_14_ai_a14_52m_72fh_14_intel_core_ultra_7_256v_16_gb_lpddr5x_1_tb_ssd_steel_gray_141303_0003_1.jpg",
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/n/o/notebook_acer_aspire_14_ai_a14_52m_72fh_14_intel_core_ultra_7_256v_16_gb_lpddr5x_1_tb_ssd_steel_gray_141303_0004_1.jpg",
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/n/o/notebook_acer_aspire_14_ai_a14_52m_72fh_14_intel_core_ultra_7_256v_16_gb_lpddr5x_1_tb_ssd_steel_gray_141303_0005_1.jpg",
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/n/o/notebook_acer_aspire_14_ai_a14_52m_72fh_14_intel_core_ultra_7_256v_16_gb_lpddr5x_1_tb_ssd_steel_gray_141303_0006_1.jpg",
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/n/o/notebook_acer_aspire_14_ai_a14_52m_72fh_14_intel_core_ultra_7_256v_16_gb_lpddr5x_1_tb_ssd_steel_gray_141303_0007_1.jpg",
+            "https://nissei.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/n/o/notebook_acer_aspire_14_ai_a14_52m_72fh_14_intel_core_ultra_7_256v_16_gb_lpddr5x_1_tb_ssd_steel_gray_141303_0008_1.jpg"
+        ],
+        "specifications": {
+            "Sistema operativo": "Windows 11 Home",
+            "Procesador": "Intel Core Ultra 7 256V (8 núcleos, 8 hilos, NPU AI Boost 47 TOPS, 2.20 GHz)",
+            "Pantalla": "14\" IPS LCD ComfyView (1920 x 1200, relación 16",
+            "Memoria RAM": "16 GB LPDDR5X",
+            "Almacenamiento": "1 TB SSD PCIe NVMe 4.0 (formato M.2)",
+            "Gráficos": "Intel ARC 140V GPU con 8 GB compartidos",
+            "Conectividad inalámbrica": "Wi-Fi 6 (IEEE 802.11ax), Bluetooth 5.3",
+            "Puertos": "2 x USB 3.2 Gen 1 Tipo-A2 x USB41 x HDMI",
+            "Audio y entrada": "2 altavoces, micrófono integrado, teclado retroiluminado blanco con tecla Copilot, AcerSense, indicadores de bloqueo y silencio",
+            "Batería": "65 Wh (Ion de litio)",
+            "Dimensiones": "12.6\" x 8.9\" x 0.67\"",
+            "Peso": "3.09 lb (1.4 kg aprox.)"
+        },
         "id": 40
     }
 ]
